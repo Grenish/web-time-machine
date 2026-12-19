@@ -1,8 +1,15 @@
 # The Web Time Machine
-An interactive history of the web and user interfaces, 1989–2026. Eight live reconstructions reimagine the same fictional Field Notes publication; they are interpretations, not archival screenshots.
 
-## Run locally
-Run `python3 -m http.server 8000` and visit http://localhost:8000. No dependencies, build step, tracking, or external assets. Primary sources are listed in each exhibit. Use the era buttons, arrow keys, or deep links such as `#pocket`.
+An interactive museum of how the web looked and worked from 1989 to 2026. Eight exhibits remake the same fictional Field Notes publication. Built with Next.js App Router and React; interface content uses no external assets.
 
-## Deploy
-Use Vercel's Other/static preset. Serve the repository root; no build or install command.
+## Run
+
+```sh
+npm ci
+npm run dev
+```
+
+Visit `http://localhost:3000`. Run `npm run build` and `npm start` for production. Vercel auto-detects the Next.js preset.
+
+Primary sources are linked per exhibit. Exhibits are recreations, not original software. Use era tabs, arrow keys, or deep links like `/#pocket`.
+
