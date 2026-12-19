@@ -1,15 +1,14 @@
-# The Web Time Machine
+# The Internet Timeline
 
-An interactive museum of how the web looked and worked from 1989 to 2026. Eight exhibits remake the same fictional Field Notes publication. Built with Next.js App Router and React; interface content uses no external assets.
+A chronological, sourced timeline of the Internet, from packet switching and ARPANET through the Web, mobile access, cloud computing and 2026. Jump links navigate a single continuous timeline. The Internet and the Web are treated as different things.
 
-## Run
+Built with Next.js App Router. The timeline is rendered to HTML, with no custom client script required.
 
-```sh
-npm ci
-npm run dev
-```
+## Run locally
 
-Visit `http://localhost:3000`. Run `npm run build` and `npm start` for production. Vercel auto-detects the Next.js preset.
+    npm ci
+    npm run dev
 
-Primary sources are linked per exhibit. Exhibits are recreations, not original software. Use era tabs, arrow keys, or deep links like `/#pocket`.
+Visit http://localhost:3000. Use `npm run build` and `npm start` for a production test. Vercel auto-detects the Next.js preset.
 
+Edit `app/timeline.js` to update milestones and source references.
